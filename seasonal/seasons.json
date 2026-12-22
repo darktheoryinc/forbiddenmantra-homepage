@@ -1,0 +1,44 @@
+{
+  "_doc": "Seasonal overlay registry. A season is active when today's LOCAL date is on or after `start` and BEFORE `end` (so the overlay switches itself off at 00:00 on the `end` date). Dates are YYYY-MM-DD, or MM-DD with \"annual\": true for a yearly window (a window that wraps the new year, e.g. 12-01 to 01-07, is fine). A season only runs when `enabled` is true and a theme folder seasonal/themes/<id>/ exists with <id>.css. See docs/SEASONAL.md for how to add Diwali, Halloween or any other celebration.",
+  "seasons": [
+    {
+      "id": "christmas",
+      "label": "Christmas",
+      "enabled": true,
+      "start": "2026-12-01",
+      "end": "2027-01-07",
+      "greeting": "Happy Holidays! Welcome to Forbidden Mantra Press. Let me help you discover your next great book.",
+      "particles": { "kind": "snow", "desktop": 24, "mobile": 12 },
+      "lights": true,
+      "garland": true,
+      "sprigs": true
+    },
+    {
+      "id": "halloween",
+      "label": "Halloween",
+      "enabled": false,
+      "status": "planned: theme art not made yet",
+      "start": "10-15",
+      "end": "11-02",
+      "annual": true,
+      "greeting": "",
+      "particles": { "kind": "leaves", "desktop": 14, "mobile": 8 },
+      "lights": false,
+      "garland": false,
+      "sprigs": false
+    },
+    {
+      "id": "diwali",
+      "label": "Diwali",
+      "enabled": false,
+      "status": "planned: set the exact dates each year (the festival follows the lunar calendar), then make the theme art",
+      "start": "2027-10-26",
+      "end": "2027-11-03",
+      "greeting": "",
+      "particles": { "kind": "sparks", "desktop": 18, "mobile": 9 },
+      "lights": true,
+      "garland": false,
+      "sprigs": false
+    }
+  ]
+}

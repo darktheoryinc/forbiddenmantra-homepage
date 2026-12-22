@@ -5,6 +5,7 @@
 // Env: FM_DATA (default data), FM_OUT (default site), FM_CONFIG (alternate site.json, for tests), FM_FIXTURE=1 (marks a test build with fictional records),
 //      AMAZON_TRACKING_ID[_<SUFFIX>] per marketplace (see config/site.json).
 import fs from 'node:fs';
+import { buildSeasonal } from './seasonal.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { slugify } from './lib.mjs';
@@ -461,7 +462,8 @@ ${page}
   </div>
   <div class="wrap">${placed('footer').map((p) => promo.renderFooter(promoView('footer', p.id), promoCtx)).join('')}<p class="disclosure" lang="en">${esc(cfg.disclosure)}</p><p class="copy">© 2025–2026 Forbidden Mantra Press</p></div>
 </footer>
-${rel === 'index.html' ? `<script>window.FM_LANGBOOKS=${JSON.stringify(LANGBOOKS).replace(/</g, '\\u003c')};</script>\n` : ''}<script src="${ROOT_PREFIX}assets/i18n.js"></script>
+${rel === 'index.html' ? `<script>window.FM_LANGBOOKS=${JSON.stringify(LANGBOOKS).replace(/</g, '\\u003c')};</script>\n` : ''}<script src="${ROOT_PREFIX}assets/seasonal/seasonal.js" data-fm-seasonal data-lights="header.site-header"></script>
+<script src="${ROOT_PREFIX}assets/i18n.js"></script>
 <script src="${ROOT_PREFIX}assets/app.js"></script>${homeAsk ? `\n<script src="${ROOT_PREFIX}assets/ask.js" defer></script>` : `\n<script src="${ROOT_PREFIX}assets/voice.js" defer data-lang="${esc(cfg.voice?.lang ?? 'en-US')}"></script>`}${process.env.FM_WIX ? `\n<script src="${ROOT_PREFIX}assets/wix-embed.js" defer></script>` : ''}
 ${LIB.enabled && !homeAsk ? `<div id="fm-librarian" hidden data-root="${ROOT_PREFIX}" data-config='${esc(JSON.stringify({ art: LIB_ART ? { ...LIB_ART, src: ROOT_PREFIX + 'assets/librarian/' + LIB_ART.file } : null, voice: LIB.voice, ai: { enabled: LIB.ai?.enabled }, startMinimizedBelowPx: LIB.startMinimizedBelowPx }))}'></div><script src="${ROOT_PREFIX}assets/librarian.js" defer></script>` : ''}
 </body>
@@ -477,6 +479,7 @@ fs.copyFileSync(path.join(ROOT, 'scripts/assets/fonts.css'), path.join(OUT, 'ass
 fs.cpSync(path.join(ROOT, 'assets-src/fonts'), path.join(OUT, 'assets/fonts'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'scripts/assets/app.js'), path.join(OUT, 'assets/app.js'));
 fs.copyFileSync(path.join(ROOT, 'scripts/assets/librarian.js'), path.join(OUT, 'assets/librarian.js'));
+buildSeasonal(ROOT, OUT); // seasonal overlay assets (inactive outside the season windows in seasonal/seasons.json)
 fs.copyFileSync(path.join(ROOT, 'scripts/assets/ask.js'), path.join(OUT, 'assets/ask.js'));
 fs.copyFileSync(path.join(ROOT, 'scripts/assets/voice.js'), path.join(OUT, 'assets/voice.js'));
 if (COVERS.entries.length) {

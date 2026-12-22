@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -100 560 940" width="560" height="940" aria-hidden="true">
+  <!-- Atma's festive scarf: emerald with cream and gold stripes. Same coordinate space as librarian.webp (560x840) plus 100px headroom. -->
+  <defs>
+    <clipPath id="w"><path d="M190 142 Q232 156 274 140 L280 160 Q234 182 188 162 Z"/></clipPath>
+    <clipPath id="t"><path d="M192 156 L226 166 L222 246 L186 238 Z"/></clipPath>
+    <linearGradient id="e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a7a6c"/><stop offset="1" stop-color="#17493f"/></linearGradient>
+  </defs>
+  <g transform="translate(2 -10)">
+  <path d="M190 142 Q232 156 274 140 L280 160 Q234 182 188 162 Z" fill="url(#e)"/>
+  <g clip-path="url(#w)" stroke-linecap="butt">
+    <path d="M206 130 L214 190 M226 130 L234 190 M246 130 L254 190 M266 130 L274 190" stroke="#f3e6c2" stroke-width="5"/>
+    <path d="M216 130 L224 190 M236 130 L244 190 M256 130 L264 190" stroke="#d8b46b" stroke-width="2.5"/>
+  </g>
+  <path d="M190 142 Q232 156 274 140" fill="none" stroke="#0e2f29" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M188 162 Q234 182 280 160" fill="none" stroke="#0e2f29" stroke-opacity=".45" stroke-width="2.5"/>
+  <path d="M192 156 L226 166 L222 246 L186 238 Z" fill="url(#e)"/>
+  <g clip-path="url(#t)">
+    <path d="M180 178 L232 190 M180 200 L232 212 M180 222 L232 234" stroke="#f3e6c2" stroke-width="7"/>
+    <path d="M180 188 L232 200 M180 210 L232 222" stroke="#d8b46b" stroke-width="3"/>
+  </g>
+  <path d="M192 156 L226 166 L222 246 L186 238 Z" fill="none" stroke="#0e2f29" stroke-opacity=".4" stroke-width="2"/>
+  <g stroke="#d8b46b" stroke-width="2.2" stroke-linecap="round">
+    <path d="M188 240 L186.5 254 M194 241.5 L192.5 256 M200 243 L198.5 257 M206 244 L205 258 M212 245 L211 259 M218 246 L217.5 260"/>
+  </g>
+  <ellipse cx="206" cy="158" rx="15" ry="11" fill="url(#e)" stroke="#0e2f29" stroke-opacity=".4" stroke-width="2"/>
+  <path d="M196 156 L216 160" stroke="#d8b46b" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

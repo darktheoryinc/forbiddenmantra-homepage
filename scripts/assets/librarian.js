@@ -201,7 +201,7 @@
   // a search page opened with ?q= : search at once
   var urlQ = (new URLSearchParams(location.search)).get('q');
   if (urlQ && mode !== 'off') submitQuery(urlQ, { source: 'url' });
-  else { say('Hello. Ask me for a title, author, subject or ISBN.'); if (mode === 'open') { setState('greet'); } }
+  else { say((window.FM_SEASON && window.FM_SEASON.greeting) || 'Hello. Ask me for a title, author, subject or ISBN.'); if (mode === 'open') { setState('greet'); } }
   setMode(mode, false, 'init');
   if (!saved && mode === 'open') { auto = true; autoY = window.pageYOffset; }
   if (!urlQ && mode === 'open') setState('greet');

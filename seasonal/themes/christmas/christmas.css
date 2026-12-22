@@ -1,0 +1,55 @@
+/* Christmas theme for the Forbidden Mantra seasonal overlay (see seasonal/engine.js, docs/SEASONAL.md).
+   All art is separate from the original artwork: hat.svg and scarf.svg are drawn over Atma in the same coordinate space as librarian.webp. */
+
+/* ---- always on while this file is loaded (these must not depend on the season attribute, so "decorations off" can hide them) ---- */
+.fm-s-strip[hidden],.fm-s-sprigs[hidden],.fm-s-greet[hidden],.fm-s-particles[hidden]{display:none!important}
+.fm-s-toggle{position:fixed;left:10px;bottom:10px;z-index:60;width:36px;height:36px;padding:0;display:flex;align-items:center;justify-content:center;font:600 16px/1 system-ui,sans-serif;color:#183F3B;background:rgba(247,241,228,.94);border:1px solid #D8B46B;border-radius:50%;cursor:pointer;opacity:.8;box-shadow:0 2px 8px rgba(24,63,59,.18)}
+.fm-s-toggle[aria-pressed=false]{color:#8a8a80;opacity:.7}
+.fm-s-toggle:hover,.fm-s-toggle:focus-visible{opacity:1;outline:none;box-shadow:0 0 0 3px rgba(216,180,107,.55)}
+.fm-s-toggle.in-host{position:absolute;left:10px;top:10px;bottom:auto;z-index:5}
+
+/* ---- themed ---- */
+html[data-fm-season=christmas]{--s-red:#a8242b;--s-gold:#D8B46B;--s-emerald:#183F3B;--s-cream:#F7F1E4}
+
+/* Atma: hat on the head layer (so it nods with her), scarf on the figure. Both are overlays; librarian.webp is untouched. */
+html[data-fm-season=christmas] .lib-headlayer{clip-path:inset(-20% -30% 83.6% -30%)!important} /* same chin line as data/librarian.json head.clipBottom, with room above for the hat */
+html[data-fm-season=christmas] .lib-headlayer::after{content:'';position:absolute;left:0;top:-11.905%;width:100%;height:111.905%;background:url(hat.svg) 0 0/100% 100% no-repeat;pointer-events:none}
+html[data-fm-season=christmas] .lib-figure::after{content:'';position:absolute;left:0;top:-11.905%;width:100%;height:111.905%;background:url(scarf.svg) 0 0/100% 100% no-repeat;pointer-events:none}
+/* the small round Atma faces (search bars, ask box, minimized chip) wear the same hat */
+html[data-fm-season=christmas] :is(.fm-face,.ask-face,.lib-chip-face){position:relative;overflow:visible}
+html[data-fm-season=christmas] :is(.fm-face,.ask-face,.lib-chip-face)::after{content:'';position:absolute;left:-147.2%;top:-75%;width:420%;height:705%;background:url(hat.svg) 0 0/100% 100% no-repeat;pointer-events:none}
+
+/* golden lights + evergreen garland, hanging under the header */
+.fm-s-strip{position:relative;height:0;z-index:49;pointer-events:none}
+.fm-s-swag,.fm-s-bulbs{position:absolute;left:0;right:0;top:0;height:36px;background-repeat:repeat-x;background-position:0 0;background-size:270px 36px}
+.fm-s-swag{background-image:url(swag.svg)}
+.fm-s-bulbs.fm-a{background-image:url(bulbs-a.svg);animation:fm-s-tw 3.2s ease-in-out infinite}
+.fm-s-bulbs.fm-b{background-image:url(bulbs-b.svg);animation:fm-s-tw 3.2s ease-in-out -1.6s infinite}
+@keyframes fm-s-tw{0%,100%{opacity:.35}50%{opacity:1}}
+@media(max-width:700px){.fm-s-swag,.fm-s-bulbs{height:26px;background-size:195px 26px}}
+
+/* evergreen sprigs on the corners of the welcome card / hero */
+html[data-fm-season=christmas] .ask-bar,html[data-fm-season=christmas] .fm-hero{position:relative}
+.fm-s-sprigs{position:absolute;inset:0;pointer-events:none;z-index:3;overflow:visible}
+.fm-s-sprig{position:absolute;top:-9px;width:clamp(64px,8vw,104px);aspect-ratio:150/90;background:url(sprig.svg) 0 0/100% 100% no-repeat}
+.ask-bar>.fm-s-sprigs .l{display:none}
+.fm-s-sprig.l{left:-8px}.fm-s-sprig.r{right:-8px;transform:scaleX(-1)}
+@media(max-width:700px){.fm-s-sprig.l{display:none}.fm-s-sprig{width:60px;top:-7px}.fm-s-sprig.r{right:-4px}}
+
+/* gentle snow: transform-only animation, a couple dozen flakes, never intercepts clicks */
+.fm-s-particles{pointer-events:none;overflow:hidden;--fall:105vh}
+.fm-s-particles.fixed{position:fixed;inset:0;z-index:40}
+.fm-s-particles.scoped{position:absolute;inset:0;z-index:1}
+.fm-s-particles i{position:absolute;top:-12px;display:block;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(24,63,59,.16),0 1px 3px rgba(24,63,59,.22);will-change:transform;animation:fm-s-fall linear infinite,fm-s-sway ease-in-out infinite alternate}
+@keyframes fm-s-fall{to{transform:translate3d(0,var(--fall),0)}}
+@keyframes fm-s-sway{from{translate:0 0}to{translate:var(--dx) 0}}
+.fm-s-hidden .fm-s-particles i,.fm-s-hidden .fm-s-bulbs{animation-play-state:paused}
+
+/* greeting line on the home page ask box */
+.fm-s-greet{margin:2px 0 8px;font-size:14.5px;line-height:1.35;color:#183F3B;font-weight:600}
+html[data-fm-season=christmas] .fm-s-greet::before{content:'✦ ';color:#b98a2e}
+
+@media(prefers-reduced-motion:reduce){
+  .fm-s-bulbs.fm-a,.fm-s-bulbs.fm-b{animation:none;opacity:.9}
+  .fm-s-particles{display:none}
+}

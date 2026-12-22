@@ -24,7 +24,7 @@ if (browser) for (const [name, vp, mobile] of [['desktop', { width: 1366, height
   if (mobile) ok(mode === 'min' && await pg.locator('.lib-chip').isVisible() && await pg.evaluate(() => /librarian\.webp/.test(getComputedStyle(document.querySelector('.lib-chip-face')).backgroundImage)), `${T} narrow screen: a small button showing HER face (${mode})`);
   else {
     ok(mode === 'open' && await pg.locator('.lib-panel').isVisible() && await pg.locator('.lib-img').evaluate((i) => i.complete && i.naturalWidth > 0), `${T} she is on screen at load: floating panel with her character image (${mode})`);
-    ok(/Hello\. Ask me for a title, author, subject or ISBN\./.test(await pg.locator('.lib-status').textContent()) && await pg.evaluate(() => { const r = document.querySelector('.lib-panel').getBoundingClientRect(); return r.right <= innerWidth && r.bottom <= innerHeight && r.left > innerWidth / 2; }), `${T} original greeting shown; panel sits in the bottom-right corner, fully inside the window`);
+    ok(/Hello\. Ask me for a title, author, subject or ISBN\.|^Happy Holidays! Welcome to Forbidden Mantra Press\./.test(await pg.locator('.lib-status').textContent()) && await pg.evaluate(() => { const r = document.querySelector('.lib-panel').getBoundingClientRect(); return r.right <= innerWidth && r.bottom <= innerHeight && r.left > innerWidth / 2; }), `${T} greeting shown (the original, or the seasonal one in season); panel sits in the bottom-right corner, fully inside the window`);
     ok(await pg.locator('.lib-btn').isVisible() && await pg.locator('.lib-btn').textContent() === 'Minimize', `${T} Minimize control present`);
   }
   // the homepage carries the inline Digital Librarian instead of the floating one (no second panel, no header search box)
