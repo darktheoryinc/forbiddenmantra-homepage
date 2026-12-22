@@ -1,21 +1,21 @@
 {
   "generated": "2026-10-27",
   "input": {
-    "verifiedRecords": 172,
+    "verifiedRecords": 424,
     "batchRecords": 17768,
     "candidateRows": 100
   },
   "publishedByProvenance": {
     "hand-verified": 172,
-    "open-library-catalogue": 16646,
-    "web-corroborated": 138
+    "open-library-catalogue": 16886,
+    "web-corroborated": 150
   },
   "published": {
-    "works": 16711,
-    "editions": 31061,
-    "outsideWorks": 16580,
+    "works": 16961,
+    "editions": 31311,
+    "outsideWorks": 16830,
     "fmpWorks": 131,
-    "authors": 10967
+    "authors": 11022
   },
   "publishedByLanguage": {
     "ar": {
@@ -31,8 +31,8 @@
       "editions": 14
     },
     "en": {
-      "works": 16707,
-      "editions": 30953
+      "works": 16957,
+      "editions": 31203
     },
     "es": {
       "works": 19,
@@ -79,21 +79,21 @@
     "note": "reported but unverified; not published, not counted as stocked"
   },
   "staged": {
-    "works": 29,
-    "withIsbn": 27,
+    "works": 26,
+    "withIsbn": 24,
     "missingIsbn": 2
   },
   "errorQueue": {
-    "total": 1307,
+    "total": 1312,
     "byStage": {
       "identifiers": 6,
-      "dedup": 1145,
+      "dedup": 1150,
       "validate": 3,
       "relevance": 153
     },
     "bySeverity": {
       "warning": 7,
-      "duplicate": 1298,
+      "duplicate": 1303,
       "error": 2
     }
   }

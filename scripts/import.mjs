@@ -287,6 +287,29 @@ const keepRank = (w) => (w.provenance?.tier !== 'open-library-catalogue' && w.pr
     console.log(`relevance: ${n} newcomer work(s) excluded`);
   }
 }
+// Editorial subject additions (config/subject-additions.json): file an already-published work under more departments or traditions.
+// Additive by default (the original subjects stay); `prepend` makes a subject the primary one; `remove` is only for a clear mis-filing.
+// Entries are matched by ISBN-13 (or title + first author when a work has none); anything unmatched or invalid is reported, never guessed.
+{
+  const f = path.join(ROOT, 'config', 'subject-additions.json');
+  if (fs.existsSync(f)) {
+    const byIsbn = new Map(), byKey = new Map();
+    for (const w of finalWorks) { for (const e of w.editions) if (e.isbn13) byIsbn.set(e.isbn13, w); byKey.set(`${normTitle(w.title)}|${slugify(w.authors[0])}`, w); }
+    let n = 0, miss = 0;
+    for (const a of JSON.parse(fs.readFileSync(f, 'utf8')).additions) {
+      const w = (a.isbn13 && byIsbn.get(a.isbn13)) || (a.title && byKey.get(`${normTitle(a.title)}|${slugify(a.author ?? '')}`));
+      if (!w) { miss++; queue({ title: a.title ?? a.isbn13, authors: [a.author ?? ''], _origin: f }, 'subject-additions', ['work not found in the published catalogue; addition not applied'], 'warning'); continue; }
+      const bad = [...(a.add ?? []), ...(a.prepend ?? []), ...(a.remove ?? [])].filter((x) => !deptIds.has(x)).concat((a.traditionAdd ?? []).filter((x) => !tradIds.has(x)));
+      if (bad.length) { queue(w, 'subject-additions', [`unknown department/tradition ${bad.join(', ')}; addition not applied`]); continue; }
+      const before = JSON.stringify([w.subjects, w.tradition]);
+      w.subjects = [...(a.prepend ?? []), ...w.subjects.filter((x) => !(a.remove ?? []).includes(x)), ...(a.add ?? [])].filter((x, i, arr) => arr.indexOf(x) === i);
+      w.tradition = [...(w.tradition ?? []), ...(a.traditionAdd ?? [])].filter((x, i, arr) => arr.indexOf(x) === i);
+      if (!w.subjects.length) { w.subjects = JSON.parse(before)[0]; queue(w, 'subject-additions', ['a work must keep at least one subject; addition not applied']); continue; }
+      if (JSON.stringify([w.subjects, w.tradition]) !== before) n++;
+    }
+    console.log(`subject additions: ${n} work(s) refiled, ${miss} not found`);
+  }
+}
 // slug uniqueness
 const seen = new Set();
 // Verified (hand/web) works claim their plain slug first so published URLs never move; bulk works take the suffixed form.

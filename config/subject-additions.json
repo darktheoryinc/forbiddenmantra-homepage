@@ -1,0 +1,2351 @@
+{
+ "_doc": "Editorial subject additions applied by scripts/import.mjs. Additive: original subjects stay unless `remove` is given. Reviewed 2026-12-22 (see docs/MEDITATION-EXPANSION-2026-12-22.md). Delete an entry to undo it.",
+ "additions": [
+  {
+   "title": "Contemplative Studies and Hinduism",
+   "author": "Rita D. Sherma",
+   "isbn13": "9780367558635",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [
+    "hindu"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Your Word Is Fire",
+   "author": "Arthur Green",
+   "isbn13": "9781580236041",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Western mysticism",
+   "author": "Edward Cuthbert Butler",
+   "isbn13": "9780486431420",
+   "add": [
+    "meditation",
+    "christian-mysticism"
+   ],
+   "traditionAdd": [
+    "christian"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Karma and Chaos",
+   "author": "Paul R. Fleischman",
+   "isbn13": "9780964948457",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Mindfulness-Based Stress Reduction Workbook",
+   "author": "Bob Stahl",
+   "isbn13": "9781684033560",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Fine Arts of Relaxation, Concentration, and Meditation",
+   "author": "Joel Levey",
+   "isbn13": "9780861719693",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Meditation in a New York Minute",
+   "author": "Mark Thornton",
+   "isbn13": "9780369370020",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "MBSR Every Day",
+   "author": "Elisha Goldstein",
+   "isbn13": "9781626251755",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Calming Your Angry Mind",
+   "author": "Jeffrey Brantley",
+   "isbn13": "9781608829279",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Stress Less, Accomplish More",
+   "author": "Emily Fletcher",
+   "isbn13": "9780062747525",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Practising the Power of Now",
+   "author": "Eckhart Tolle",
+   "isbn13": "9781444703863",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Dreams of Awakening",
+   "author": "Charlie Morley",
+   "isbn13": "9781781802021",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Prosperity Meditations",
+   "author": "Susan Shumsky",
+   "isbn13": "9781612834689",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Your 3 Best Superpowers",
+   "author": "Sonia Choquette",
+   "isbn13": "9781401944568",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Reiki Meditations for Beginners",
+   "author": "Lawrence Ellyard",
+   "isbn13": "9780910261975",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Tarot : the Way to Mindfulness",
+   "author": "Johannes Fiebig",
+   "isbn13": "9780738766621",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Imitation of Christ",
+   "author": "William Benham",
+   "isbn13": "9798818036472",
+   "add": [
+    "meditation"
+   ],
+   "prepend": [
+    "christian-mysticism"
+   ],
+   "remove": [
+    "divination"
+   ],
+   "traditionAdd": [
+    "christian"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Grassroots Zen",
+   "author": "Perle Besserman",
+   "isbn13": "9780804832434",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "New Zen for Women",
+   "author": "Perle Besserman",
+   "isbn13": "9780230610859",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Minding the Temple of the Soul",
+   "author": "Tamar Frankiel",
+   "isbn13": "9781580237086",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Metaphysical Meditations",
+   "author": "Yogananda Paramahansa",
+   "isbn13": "9781565891791",
+   "add": [
+    "meditation",
+    "yoga"
+   ],
+   "traditionAdd": [
+    "hindu"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "The inner guide meditation",
+   "author": "Edwin C. Steinbrecher",
+   "isbn13": "9780877286578",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Stages of Consciousness",
+   "author": "Georg Kuhlewind",
+   "isbn13": "9780940262089",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Art of Contemplation",
+   "author": "Mary Angelon Young",
+   "isbn13": "9781942493655",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Be the Change",
+   "author": "Ed Shapiro",
+   "isbn13": "9781402782398",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Mindfulness and Mysticism",
+   "author": "Ora Nadrich",
+   "isbn13": "9780578981338",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Super Mind",
+   "author": "Norman E. Rosenthal",
+   "isbn13": "9781504714907",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Path of Centering Prayer",
+   "author": "David Frenette",
+   "isbn13": "9781622038664",
+   "add": [
+    "meditation",
+    "christian-mysticism"
+   ],
+   "traditionAdd": [
+    "christian"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Quick Calm",
+   "author": "Jennifer R. Wolkin",
+   "isbn13": "9781684036080",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Zen Meditation in Psychotherapy",
+   "author": "C. Alexander Simpkins",
+   "isbn13": "9781118159330",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Mirror Meditation",
+   "author": "Tara Well",
+   "isbn13": "9781684039692",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Mindfulness for Bipolar Disorder",
+   "author": "William R. Marchand",
+   "isbn13": "9781626251854",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Meditation Interventions to Rewire the Brain",
+   "author": "Jeff Tarrant",
+   "isbn13": "9781683730736",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Waking, dreaming, being",
+   "author": "Evan Thompson",
+   "isbn13": "9780231137096",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Neuroscience of Yoga and Meditation",
+   "author": "Brittany Fair",
+   "isbn13": "9781913426446",
+   "add": [
+    "meditation",
+    "yoga"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Jhana Consciousness",
+   "author": "Paul Dennison",
+   "isbn13": "9781645470809",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Neuroscience of Meditation",
+   "author": "Yi-Yuan Tang",
+   "isbn13": "9780128182673",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "The Path of Serenity and Insight",
+   "author": "Henepola Gunaratana",
+   "isbn13": "9789993411277",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Taming the Drunken Monkey",
+   "author": "William L. Mikulas",
+   "isbn13": "9780738740492",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Jhanas",
+   "author": "Shaila Catherine",
+   "isbn13": "9781614299707",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "22 Meditations to Identify and Release Your Fears",
+   "author": "Kundalini Research Institute",
+   "isbn13": "9780978698935",
+   "add": [
+    "meditation",
+    "yoga"
+   ],
+   "traditionAdd": [
+    "hindu"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Meditation",
+   "author": "Rosemary A. Stevens",
+   "isbn13": "9780203785881",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Everyday kabbalah",
+   "author": "Melinda Ribner",
+   "isbn13": "9780806519807",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [
+    "jewish"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Two Traditions of Meditation in Ancient India",
+   "author": "Johannes Bronkhorst",
+   "isbn13": "9788120816435",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "The psychology of enlightenment",
+   "author": "Chitrabhanu",
+   "isbn13": "9780875730370",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "God at the center",
+   "author": "David R. Blumenthal",
+   "isbn13": "9780062548399",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Zen and Hasidism",
+   "author": "Harold Heifetz",
+   "isbn13": "9780881255423",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "The heart of Buddhist meditation (Satipaṭṭhāna)",
+   "author": "Nyanaponika Thera",
+   "isbn13": "9780877280736",
+   "add": [
+    "meditation"
+   ],
+   "prepend": [
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Sweet Zen",
+   "author": "Cheri Huber",
+   "isbn13": "9781733707039",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Breath by Breath",
+   "author": "Larry Rosenberg",
+   "isbn13": "9781590301364",
+   "add": [
+    "meditation"
+   ],
+   "prepend": [
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Contemplative Wicca",
+   "author": "Teresa Chupp",
+   "isbn13": "9781911597094",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Wake, Bake and Meditate",
+   "author": "Kerri Connor",
+   "isbn13": "9780738760674",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "420 Meditations",
+   "author": "Kerri Connor",
+   "isbn13": "9780738765280",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Zen Wisdom",
+   "author": "Timothy Freke",
+   "isbn13": "9780806999722",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Meditations for people in crisis",
+   "author": "Paul Brunton",
+   "isbn13": "9780943914770",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Meditation",
+   "author": "Brian Weiss",
+   "isbn13": "9781781804926",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Meditations for Breaking the Habit of Being Yourself",
+   "author": "Joe Dispenza",
+   "isbn13": "9781401949754",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Toward a deeper meditation",
+   "author": "Edgar Cayce",
+   "isbn13": "9780876045275",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Creative Meditation",
+   "author": "Joseph Murphy",
+   "isbn13": "9781465328946",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Meditations",
+   "author": "Shakti Gawain",
+   "isbn13": "9780931432682",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Gateway to wisdom",
+   "author": "John Blofeld",
+   "isbn13": "9780044406501",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "taoist",
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Meditation and the Bible",
+   "author": "Aryeh Kaplan",
+   "isbn13": "9781609254865",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Jewish meditation",
+   "author": "Aryeh Kaplan",
+   "isbn13": "9780805240061",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "True Meditation",
+   "author": "Adyashanti",
+   "isbn13": "9780369308016",
+   "add": [
+    "meditation"
+   ],
+   "traditionAdd": [
+    "nondual"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Threshold of the Spiritual World",
+   "author": "Rudolf Steiner",
+   "isbn13": "9781732461314",
+   "add": [
+    "meditation"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Meditation--the complete guide",
+   "author": "Patricia Monaghan",
+   "isbn13": "9781577310884",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Mindfulness on the Go",
+   "author": "Padraig O'Morain",
+   "isbn13": "9781444788549",
+   "add": [
+    "meditation",
+    "mindfulness"
+   ],
+   "traditionAdd": [
+    "secular"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "How to Live When a Loved One Dies",
+   "author": "Thích Nhất Hạnh",
+   "isbn13": "9781946764805",
+   "add": [
+    "meditation",
+    "buddhism"
+   ],
+   "traditionAdd": [
+    "buddhist"
+   ],
+   "reason": "manual review: meditation or contemplative-practice book filed outside the meditation departments"
+  },
+  {
+   "title": "Meditation",
+   "author": "Bhagwan Rajneesh",
+   "isbn13": "9780312148201",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation as medicine",
+   "author": "Dharma Singh Khalsa",
+   "isbn13": "9780743400640",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness",
+   "author": "Mark Williams",
+   "isbn13": "9780748131419",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Thoughts and Meditations",
+   "author": "Kahlil Gibran",
+   "isbn13": "9788187061489",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Centuries of Meditations",
+   "author": "Thomas Traherne",
+   "isbn13": "9780882706450",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation in action.",
+   "author": "Chögyam Trungpa",
+   "isbn13": "9781570622021",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations and devotions",
+   "author": "John Henry Newman",
+   "isbn13": "9780809105984",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation and Kabbalah",
+   "author": "Aryeh Kaplan",
+   "isbn13": "9781568213811",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness for Dummies",
+   "author": "Shamash Alidina",
+   "isbn13": "9781118868195",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Spiritual Direction and Meditation",
+   "author": "Thomas Merton",
+   "isbn13": "9780814604120",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Art of Zen Meditation",
+   "author": "Howard Fast",
+   "isbn13": "9781453242216",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Yoga Nidra Meditations",
+   "author": "Julie Lusk",
+   "isbn13": "9780738764795",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Deep Meditation - Pathway to Personal Freedom",
+   "author": "Yogani",
+   "isbn13": "9780976465553",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Why Meditation?",
+   "author": "Vimala Thakar",
+   "isbn13": "9788120800472",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations (Shambhala Classics)",
+   "author": "Jiddu Krishnamurti",
+   "isbn13": "9781570629419",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Why Should I Meditate?",
+   "author": "Jiddu Krishnamurti",
+   "isbn13": "9781846047541",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation pictorial",
+   "author": "Madhvacharya Prabhu",
+   "isbn13": "9780981933221",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Asian Traditions of Meditation",
+   "author": "Halvor Eifring",
+   "isbn13": "9780824855703",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Progressive stages of meditation on emptiness",
+   "author": "Khenpo Tsultrim Gyamtso Rinpoche",
+   "isbn13": "9780951147702",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Masters of Meditation and Miracles",
+   "author": "Tulku Thondup",
+   "isbn13": "9781570625091",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "A Guide to Walking Meditation",
+   "author": "Thích Nhất Hạnh",
+   "isbn13": "9780317608816",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "10 Ways to Meditate",
+   "author": "Paul Reps",
+   "isbn13": "9780834800410",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Ten Ways to Meditate",
+   "author": "Paul Reps",
+   "isbn13": "9780834802568",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Guided meditations, explorations, and healings",
+   "author": "Stephen Levine",
+   "isbn13": "9780385417372",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Concentration and meditation",
+   "author": "Christmas Humphreys",
+   "isbn13": "9781852300081",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Centering Prayer and Inner Awakening",
+   "author": "Cynthia Bourgeault",
+   "isbn13": "9781561013203",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Christian Meditation",
+   "author": "John Main",
+   "isbn13": "9780919815025",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations",
+   "author": "Dorothy Day",
+   "isbn13": "9780872432277",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditating on the Word",
+   "author": "Dietrich Bonhoeffer",
+   "isbn13": "9780936384436",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The Mystic Way with Christian Meditation Practice Guide",
+   "author": "Evelyn Underhill",
+   "isbn13": "9780999092835",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindful Poetry Moments",
+   "author": "Patrick Raneses",
+   "isbn13": "9798218460747",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindful Learning",
+   "author": "Craig Hassed",
+   "isbn13": "9781775591337",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditator's Atlas",
+   "author": "Matt Flickstein",
+   "isbn13": "9781282727717",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Christian Meditation",
+   "author": "James Finley",
+   "isbn13": "9780060750640",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "How to meditate",
+   "author": "Kathleen McDonald",
+   "isbn13": "9780861710096",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Twenty-five doors to meditation",
+   "author": "William Bodri",
+   "isbn13": "9781578630356",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "9 Secrets of Successful Meditation",
+   "author": "Samprasad Vinod",
+   "isbn13": "9781842930373",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness in the Garden",
+   "author": "Zachiah Murray",
+   "isbn13": "9780938077527",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation as spiritual culmination",
+   "author": "Sarvagatananda Swami.",
+   "isbn13": "9788175053106",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation",
+   "author": "Mouni Sadhu",
+   "isbn13": "9781904658061",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "How to Meditate",
+   "author": "Lawrence LeShan",
+   "isbn13": "9781855382770",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation",
+   "author": "Eknath Easwaran",
+   "isbn13": "9780915132676",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Tibetan Meditation",
+   "author": "Tarthang Tulku.",
+   "isbn13": "9781844832064",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditating With Children",
+   "author": "Deborah Rozman",
+   "isbn13": "9780970028600",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Little Bit of Mindfulness",
+   "author": "Amy Leigh Mercree",
+   "isbn13": "9781454958932",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Practical meditation",
+   "author": "B. K. Jayanti",
+   "isbn13": "9781402766268",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation Week by Week",
+   "author": "David Fontana",
+   "isbn13": "9781844834068",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Little Book of Mudra Meditations",
+   "author": "Autumn Adams",
+   "isbn13": "9781646114900",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Guided Meditation Handbook",
+   "author": "Georgia Keal",
+   "isbn13": "9781787750487",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness and Guided Meditation Mastery : 6 Books in 1",
+   "author": "Evelin Bennett",
+   "isbn13": "9781801648417",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Chakra Healing, Yoga Nidra and Yoga Sutra of Patanjali : 3 Books in 1",
+   "author": "Evelin Bennett",
+   "isbn13": "9781801648400",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "How to meditate",
+   "author": "John Novak",
+   "isbn13": "9781565892347",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation Mind and Patanjali's Yoga",
+   "author": "Swami Bhaskarananda",
+   "isbn13": "9788171209910",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation and yoga in psychotherapy",
+   "author": "Annellen M. Simpkins",
+   "isbn13": "9780470920565",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation & Its Practices",
+   "author": "Swami Adiswarananda",
+   "isbn13": "9781594731051",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Psychology of Yoga and Meditation : Lectures Delivered at ETH Zurich, Volume 6",
+   "author": "Carl Gustav Jung",
+   "isbn13": "9780691213774",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Debating Yoga and Mindfulness in Public Schools",
+   "author": "Candy Gunther Brown",
+   "isbn13": "9781469648484",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Exploring Meditation",
+   "author": "Susan Shumsky",
+   "isbn13": "9781632658296",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Exploring meditation",
+   "author": "Susan G. Shumsky",
+   "isbn13": "9781564145628",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The path of meditation =",
+   "author": "Bhagwan Rajneesh",
+   "isbn13": "9788172610715",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation",
+   "author": "Samadhi",
+   "isbn13": "9781425731298",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations",
+   "author": "Ram Swarup",
+   "isbn13": "9788185990644",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Creative Meditation.",
+   "author": "Anagarika Govinda",
+   "isbn13": "9780835604727",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Guided Meditation for Anxiety",
+   "author": "Kaizen Mindfulness Meditations",
+   "isbn13": "9781951429201",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Guided Meditation for Kundalini Awakening",
+   "author": "Kaizen Mindfulness Meditations",
+   "isbn13": "9781951754129",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation for Beginners : This Book Includes",
+   "author": "Nicole Crystals",
+   "isbn13": "9781801137621",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Chakra Meditation",
+   "author": "Jacopo De Rosa",
+   "isbn13": "9781967657063",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Chakra Meditation",
+   "author": "New Mindfulness Lab",
+   "isbn13": "9781801547178",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Guided Self Healing Meditations",
+   "author": "Healing Meditation Academy",
+   "isbn13": "9781800600676",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Chakra Meditation",
+   "author": "Lewis James",
+   "isbn13": "9781806316670",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Chakra Meditation",
+   "author": "Layne Redmond",
+   "isbn13": "9781591791782",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Cartesian meditations",
+   "author": "Edmund Husserl",
+   "isbn13": "9789024700684",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Buddha Meditations",
+   "author": "Lisa T. E. Sonne",
+   "isbn13": "9781435155862",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations on Living, Dying and Loss",
+   "author": "Karma-gliṅ-pa",
+   "isbn13": "9781101152430",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation and wisdom",
+   "author": "Xinding",
+   "isbn13": "9781944271022",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "A mindful journey",
+   "author": "Kamburāvala Siri Rēvata Himi.",
+   "isbn13": "9789556612981",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Foundations of Mindfulness",
+   "author": "Eric Harrison",
+   "isbn13": "9781615192571",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The Way of Mindfulness",
+   "author": "Soma Thera",
+   "isbn13": "9789552402562",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditator's Guidebook to the Secret of the Golden Flower",
+   "author": "J. J. Semple",
+   "isbn13": "9780996238694",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation for Beginners",
+   "author": "Jack Kornfield",
+   "isbn13": "9780553816921",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Inner Peace : Discover the Power of Mindfulness and Emotional Mastery to Cultivate a Life of Inner Peace and Happiness",
+   "author": "Lance Richards",
+   "isbn13": "9798889130239",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Taoist Nei Dan Inner Meditation",
+   "author": "david Twicken",
+   "isbn13": "9781839973871",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Buddha's Book of Daily Meditations",
+   "author": "Christopher Titmuss",
+   "isbn13": "9781846043604",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Modern meditations",
+   "author": "Nichikō Niwano",
+   "isbn13": "9784333014774",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Buddha's Book of Meditation",
+   "author": "Joseph Emet",
+   "isbn13": "9781629535432",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation, the first and last freedom",
+   "author": "Bhagwan Rajneesh",
+   "isbn13": "9783893381289",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Full Catastrophe Living How to Cope with Stress, Pain and Illness Using Mindfulness Meditation [Paperback] Jon Kabat-Zinn",
+   "author": "Jon Kabat-Zinn",
+   "isbn13": "9780749958411",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Seeds of contemplation",
+   "author": "Thomas Merton",
+   "isbn13": "9780811209908",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mantra Meditation",
+   "author": "Thomas Ashley-Farrand",
+   "isbn13": "9781591797838",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Yoga, Tantra and meditation in daily life",
+   "author": "Janakananda Saraswati (swami)",
+   "isbn13": "9780712698726",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The stages of A-khrid meditation",
+   "author": "Bru-sgom Rgyal-ba-gʼyung-drung",
+   "isbn13": "9788186470039",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Art of Zen Meditation, The",
+   "author": "Howard Fast",
+   "isbn13": "9781536644289",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Art and Skill of Buddhist Meditation",
+   "author": "Richard Shankman",
+   "isbn13": "9781458794093",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The Tao of Meditation",
+   "author": "Tsung Hwa Jou",
+   "isbn13": "9780804814652",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "T'ai chi ch'uan and meditation",
+   "author": "Da Liu",
+   "isbn13": "9780805240115",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Taiji As Moving Meditation",
+   "author": "Paul Fendos",
+   "isbn13": "9781787750449",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditate",
+   "author": "Swami Muktananda",
+   "isbn13": "9780791409787",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Aspects of Meditation Book 2",
+   "author": "Osho",
+   "isbn13": "9781250786456",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Aspects of Meditation Book 1",
+   "author": "Osho",
+   "isbn13": "9781250786425",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Aspects of Meditation Book 4",
+   "author": "Osho",
+   "isbn13": "9781250786494",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Aspects of Meditation Book 3",
+   "author": "Osho",
+   "isbn13": "9781250786470",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The Myth of Freedom and the Way of Meditation (Shambhala Pocket Classics)",
+   "author": "Chögyam Trungpa",
+   "isbn13": "9781590302897",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness in Action",
+   "author": "Chogyam Trungpa",
+   "isbn13": "9780834800281",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The myth of freedom and the way of meditation",
+   "author": "Chögyam Trungpa",
+   "isbn13": "9781570629334",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Stages of Meditation",
+   "author": "His Holiness Tenzin Gyatso the XIV Dalai Lama",
+   "isbn13": "9780712629638",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation",
+   "author": "Sogyal Rinpoche",
+   "isbn13": "9780062511140",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness in Plain English",
+   "author": "Bhante Gunaratana",
+   "isbn13": "9781282728004",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The meditation handbook",
+   "author": "Kelsang Gyatso",
+   "isbn13": "9780948006449",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The New Meditation Handbook",
+   "author": "Kelsang Gyatso",
+   "isbn13": "9780948006906",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "What Is Meditation?",
+   "author": "Geshe Kelsang Gyatso",
+   "isbn13": "9781906665487",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindful Way Through Depression",
+   "author": "Mark Williams",
+   "isbn13": "9781462553921",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness-Based Stress Reduction",
+   "author": "Susan L. Woods",
+   "isbn13": "9781684035618",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "What Happens in Mindfulness",
+   "author": "John Teasdale",
+   "isbn13": "9781462550494",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness for Psychosis",
+   "author": "Paul Chadwick",
+   "isbn13": "9781462564538",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindful Way Workbook",
+   "author": "John Teasdale",
+   "isbn13": "9781462512959",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation Is Not What You Think",
+   "author": "Jon Kabat-Zinn",
+   "isbn13": "9780316522021",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Healing Power of Mindfulness",
+   "author": "Jon Kabat-Zinn",
+   "isbn13": "9780349421124",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness for beginners",
+   "author": "Jon Kabat-Zinn",
+   "isbn13": "9781604076585",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness meditation for everyday life",
+   "author": "Jon Kabat-Zinn",
+   "isbn13": "9780749914226",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Master of Mindfulness",
+   "author": "Laurie Grossman",
+   "isbn13": "9781626255807",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Running with the Mind of Meditation",
+   "author": "Sakyong Mipham",
+   "isbn13": "9780307888181",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Contemplative science",
+   "author": "B. Alan Wallace",
+   "isbn13": "9780231138345",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations of a Buddhist Skeptic",
+   "author": "B. Alan Wallace",
+   "isbn13": "9781281961389",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness, Bliss, and Beyond",
+   "author": "Ajahn Brahm",
+   "isbn13": "9781282727854",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Purpose and Practice of Buddhist Meditation",
+   "author": "Sangharakshita",
+   "isbn13": "9781909314146",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation and the Classroom",
+   "author": "Judith Simmer-Brown",
+   "isbn13": "9781438437897",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Buddhist meditation",
+   "author": "Edward Conze",
+   "isbn13": "9788121507813",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Creative Meditation and Multi-Dimensional Consciousness",
+   "author": "Lama Gnagarika Govinda",
+   "isbn13": "9781648373299",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "New seeds of contemplation",
+   "author": "Thomas Merton",
+   "isbn13": "9781590300497",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "CONTEMPLATIVE PRAYER",
+   "author": "Thomas Merton",
+   "isbn13": "9780232512076",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Contemplation in a world of action",
+   "author": "Thomas Merton",
+   "isbn13": "9780268008345",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Springs of Contemplation",
+   "author": "Thomas Merton",
+   "isbn13": "9781429945110",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "What Is Contemplation?",
+   "author": "Thomas Merton",
+   "isbn13": "9780872431034",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Original Child Bomb: Points for Meditation to Be Scratched on the Walls of a Cave.",
+   "author": "Thomas Merton",
+   "isbn13": "9780758177858",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations with Meister Eckhart",
+   "author": "Meister Eckhart",
+   "isbn13": "9780939680047",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations on the Parables of Jesus",
+   "author": "Thomas Keating",
+   "isbn13": "9780824502508",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The daily reader for contemplative living",
+   "author": "Thomas Keating",
+   "isbn13": "9780826415158",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Active Meditations for Contemplative Prayer",
+   "author": "Thomas Keating",
+   "isbn13": "9780826428219",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Spirituality, Contemplation, and Transformation",
+   "author": "Thomas Keating",
+   "isbn13": "9781590561102",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The Heart of Centering Prayer",
+   "author": "Cynthia Bourgeault",
+   "isbn13": "9781543602227",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations on the Life of Christ",
+   "author": "Thomas à Kempis",
+   "isbn13": "9780801001239",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Contemplation of the Holy Mysteries",
+   "author": "Muhyiddin Ibn 'Arabi",
+   "isbn13": "9781905937202",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The meditative mind",
+   "author": "Daniel Goleman",
+   "isbn13": "9780874778335",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Why We Meditate",
+   "author": "Daniel Goleman",
+   "isbn13": "9781982178451",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Science of Meditation",
+   "author": "Daniel Goleman",
+   "isbn13": "9780241975688",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Varieties of the Meditative Experience",
+   "author": "Daniel Goleman",
+   "isbn13": "9780712617406",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness for Creativity",
+   "author": "Danny Penman",
+   "isbn13": "9780349408224",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness for Health",
+   "author": "Danny Penman",
+   "isbn13": "9781405522519",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness Guide for Survival",
+   "author": "Ruby Wax",
+   "isbn13": "9781787399662",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation for Fidgety Skeptics",
+   "author": "Dan Harris",
+   "isbn13": "9781473691391",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The headspace guide to... a mindful pregnancy",
+   "author": "Andy Puddicombe",
+   "isbn13": "9781444722222",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The Headspace Guide To... Mindfulness & Meditation",
+   "author": "Andy Puddicombe",
+   "isbn13": "9781444722239",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Teaching the Mindful Self-Compassion Program",
+   "author": "Christopher K. Germer",
+   "isbn13": "9781462539024",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindful Self-Compassion Workbook",
+   "author": "Kristin Neff",
+   "isbn13": "9781462526789",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Teaching Mindfulness Skills to Kids and Teens",
+   "author": "Christopher Willard",
+   "isbn13": "9781462522408",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness on the Go",
+   "author": "Jan Chozen Bays",
+   "isbn13": "9781611804454",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindful Discipline",
+   "author": "Shauna Shapiro",
+   "isbn13": "9781608828869",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Art of Meditation",
+   "author": "Matthieu Ricard",
+   "isbn13": "9781782395393",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness Meditations for the Anxious Traveler",
+   "author": "Elisha Goldstein",
+   "isbn13": "9781451683950",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness Meditations for the Frantic Parent",
+   "author": "Elisha Goldstein",
+   "isbn13": "9781451687118",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Mindfulness Meditations for the Troubled Sleeper",
+   "author": "Elisha Goldstein",
+   "isbn13": "9781451683998",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Psycho-analysis and meditation",
+   "author": "B. S. Goel",
+   "isbn13": "9788185082042",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "A woman's book of meditation",
+   "author": "Hari Kaur Khalsa",
+   "isbn13": "9781583332535",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Kundalini and Meditation",
+   "author": "Arjan Dass Malik",
+   "isbn13": "9788173043239",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Heart of Meditation, The",
+   "author": "His Holiness Tenzin Gyatso the XIV Dalai Lama",
+   "isbn13": "9781531835682",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations on Living, Dying and Loss",
+   "author": "His Holiness Tenzin Gyatso the XIV Dalai Lama",
+   "isbn13": "9780140455458",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Teaching from the Heart of Mindfulness",
+   "author": "Lauren Alderfer",
+   "isbn13": "9780996087278",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Bridges to contemplative living with Thomas Merton",
+   "author": "Thomas Merton",
+   "isbn13": "9781594710902",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Thomas Merton - Spiritual Direction and Meditation",
+   "author": "Thomas Merton",
+   "isbn13": "9781446503966",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditations on Death",
+   "author": "Thomas à Kempis",
+   "isbn13": "9781505128086",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Superconscious meditation",
+   "author": "Daniel R. Condron",
+   "isbn13": "9780944386217",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Kundalini yoga meditation",
+   "author": "David Shannahoff-Khalsa",
+   "isbn13": "9780393704754",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Kundalini yoga meditation for complex psychiatric disorders",
+   "author": "David Shannahoff-Khalsa",
+   "isbn13": "9780393705683",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "The Miracle of Mindfulness",
+   "author": "Thich Nhat Hanh",
+   "isbn13": "9780807012390",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  },
+  {
+   "title": "Meditation for the Love of It",
+   "author": "Sally Kempton",
+   "isbn13": "9781604070811",
+   "add": [
+    "meditation"
+   ],
+   "reason": "title names meditation or mindfulness practice; already filed in a meditation-hub department"
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 {
  "generated": "2026-10-27",
  "trackingId": "darktheoryinc-20",
- "eligibleUsLinks": 31055,
- "taggedCorrectly": 31055,
+ "eligibleUsLinks": 31293,
+ "taggedCorrectly": 31293,
  "percentCorrect": 100,
  "usLinksByKind": {
   "product": 1177,
-  "search": 29878
+  "search": 30116
  },
  "nonUsLinks": {
   "amazon.co.uk": 2,

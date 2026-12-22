@@ -211,42 +211,6 @@
    "origin": "staging/outside-candidates.psv:28"
   },
   {
-   "title": "Shakti Mantras",
-   "subtitle": "Tapping into the Great Goddess Energy Within",
-   "authors": [
-    "Thomas Ashley-Farrand"
-   ],
-   "subjects": [
-    "sanskrit-mantras",
-    "hinduism",
-    "tantra"
-   ],
-   "tradition": [
-    "hindu"
-   ],
-   "level": "beginner",
-   "editions": [
-    {
-     "format": "paperback",
-     "language": "en",
-     "publisher": "Ballantine",
-     "year": 2003,
-     "isbn13": "9780345443045",
-     "isbn10": "0345443047"
-    }
-   ],
-   "sources": [
-    {
-     "label": "Editorial shortlist (candidate; details unverified)",
-     "url": "staging/outside-candidates.psv#row38",
-     "accessed": "2026-10-27",
-     "supports": "candidate only"
-    }
-   ],
-   "status": "staged-needs-verification",
-   "origin": "staging/outside-candidates.psv:38"
-  },
-  {
    "title": "Mantras for Everyday Life",
    "subtitle": "",
    "authors": [
@@ -314,40 +278,6 @@
    ],
    "status": "staged-needs-verification",
    "origin": "staging/outside-candidates.psv:40"
-  },
-  {
-   "title": "Wheels of Life",
-   "subtitle": "The Classic Guide to the Chakra System",
-   "authors": [
-    "Anodea Judith"
-   ],
-   "subjects": [
-    "subtle-body"
-   ],
-   "tradition": [
-    "hindu"
-   ],
-   "level": "beginner",
-   "editions": [
-    {
-     "format": "paperback",
-     "language": "en",
-     "publisher": "Llewellyn",
-     "year": 1999,
-     "isbn13": "9781567184020",
-     "isbn10": "1567184022"
-    }
-   ],
-   "sources": [
-    {
-     "label": "Editorial shortlist (candidate; details unverified)",
-     "url": "staging/outside-candidates.psv#row42",
-     "accessed": "2026-10-27",
-     "supports": "candidate only"
-    }
-   ],
-   "status": "staged-needs-verification",
-   "origin": "staging/outside-candidates.psv:42"
   },
   {
    "title": "Tao Te Ching",
@@ -490,41 +420,6 @@
    ],
    "status": "staged-needs-verification",
    "origin": "staging/outside-candidates.psv:48"
-  },
-  {
-   "title": "The Root of Chinese Qigong",
-   "subtitle": "Secrets of Qigong Training",
-   "authors": [
-    "Yang Jwing-Ming"
-   ],
-   "subjects": [
-    "qigong",
-    "neigong"
-   ],
-   "tradition": [
-    "chinese-internal-arts"
-   ],
-   "level": "intermediate",
-   "editions": [
-    {
-     "format": "paperback",
-     "language": "en",
-     "publisher": "YMAA Publication Center",
-     "year": 1997,
-     "isbn13": "9781886969506",
-     "isbn10": "1886969507"
-    }
-   ],
-   "sources": [
-    {
-     "label": "Editorial shortlist (candidate; details unverified)",
-     "url": "staging/outside-candidates.psv#row52",
-     "accessed": "2026-10-27",
-     "supports": "candidate only"
-    }
-   ],
-   "status": "staged-needs-verification",
-   "origin": "staging/outside-candidates.psv:52"
   },
   {
    "title": "Beginning Mo Pai Nei Kung",

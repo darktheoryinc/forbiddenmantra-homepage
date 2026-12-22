@@ -115,7 +115,7 @@ if (r.status === 0) {
   for (const f of html) for (const m of fs.readFileSync(f, 'utf8').matchAll(/amazon\.com[^"'<>\s]*[?&]tag=([A-Za-z0-9_-]+)/g)) { tags.add(m[1]); links++; }
   ok(links > 5000 && tags.size === 1 && tags.has('darktheoryinc-20'), `affiliate links carry only the tracking ID darktheoryinc-20 (${links} links checked across ${html.length} pages)`);
   const cat = J('data/catalogue.json');
-  ok(cat.works.length === 16711 && cat.works.reduce((n, w) => n + w.editions.length, 0) === 31061 && cat.authors.length === 10967, 'catalogue: 16,711 works, 31,061 editions, 10,967 authors');
+  ok(cat.works.length >= 16711 && cat.works.reduce((n, w) => n + w.editions.length, 0) >= 31061 && cat.authors.length >= 10967, `catalogue keeps at least the original 16,711 works, 31,061 editions and 10,967 authors (now ${cat.works.length} / ${cat.works.reduce((n, w) => n + w.editions.length, 0)} / ${cat.authors.length})`);
   const prot = new Set(J('config/protected-original-isbns.json').isbns), have = new Set(cat.works.flatMap((w) => w.editions.map((e) => e.isbn13 ?? e.asin)));
   ok([...prot].every((i) => have.has(i)), `all ${prot.size} original edition identifiers are present`);
 

@@ -69,6 +69,14 @@
       "intro": "Traditional systems that treat body, mind and environment as one whole, such as Ayurveda, Chinese medicine and herbal lore. Entries describe what each tradition claims and are not medical advice."
     },
     {
+      "id": "meditation",
+      "name": "Meditation",
+      "hubs": [
+        "meditation-yoga-mantra"
+      ],
+      "intro": "Books on meditation practice and contemplation across traditions: Buddhist, Zen, Vipassana and Tibetan; yogic, Hindu and Tantric; Taoist inner cultivation; Christian contemplative prayer and Sufi remembrance; plus modern teachers and the secular mindfulness movement. Where a classic is in the public domain in the United States, the book page links to a free full text."
+    },
+    {
       "id": "mindfulness",
       "name": "Mindfulness",
       "hubs": [

@@ -16031,6 +16031,21 @@
    "origin": "staging/outside-candidates.psv:37"
   },
   {
+   "title": "Shakti Mantras",
+   "authors": [
+    "Thomas Ashley-Farrand"
+   ],
+   "isbn13": [
+    "9780345443045"
+   ],
+   "stage": "dedup",
+   "severity": "duplicate",
+   "reasons": [
+    "already published as \"Shakti Mantras\""
+   ],
+   "origin": "staging/outside-candidates.psv:38"
+  },
+  {
    "title": "Mantras for Everyday Life",
    "authors": [
     "Thomas Ashley-Farrand"
@@ -16057,6 +16072,21 @@
     "possible additional edition of published \"Eastern body, Western mind\" (ISBN 9781587613678 not in its edition list)"
    ],
    "origin": "staging/outside-candidates.psv:41"
+  },
+  {
+   "title": "Wheels of Life",
+   "authors": [
+    "Anodea Judith"
+   ],
+   "isbn13": [
+    "9781567184020"
+   ],
+   "stage": "dedup",
+   "severity": "duplicate",
+   "reasons": [
+    "possible additional edition of published \"Wheels of Life\" (ISBN 9781567184020 not in its edition list)"
+   ],
+   "origin": "staging/outside-candidates.psv:42"
   },
   {
    "title": "Anatomy of the Spirit",
@@ -16128,6 +16158,21 @@
     "already published as \"The way of qigong = [Ch'i kung chi tao]\""
    ],
    "origin": "staging/outside-candidates.psv:51"
+  },
+  {
+   "title": "The Root of Chinese Qigong",
+   "authors": [
+    "Yang Jwing-Ming"
+   ],
+   "isbn13": [
+    "9781886969506"
+   ],
+   "stage": "dedup",
+   "severity": "duplicate",
+   "reasons": [
+    "already published as \"The Root of Chinese Qigong\""
+   ],
+   "origin": "staging/outside-candidates.psv:52"
   },
   {
    "title": "Beginning Mo Pai Nei Kung",
@@ -16686,6 +16731,48 @@
    ]
   },
   {
+   "title": "Hatha Yoga Pradipika",
+   "authors": [
+    "Swami Muktibodhananda"
+   ],
+   "isbn13": [
+    "9788185787381"
+   ],
+   "stage": "dedup",
+   "severity": "duplicate",
+   "reasons": [
+    "same title and author as \"Hatha Yoga Pradipika\" (hatha-yoga-pradipika) under a variant author spelling; kept the richer record"
+   ]
+  },
+  {
+   "title": "The Way of a Pilgrim",
+   "authors": [
+    "R.M. French (Translator)"
+   ],
+   "isbn13": [
+    "9780281042074"
+   ],
+   "stage": "dedup",
+   "severity": "duplicate",
+   "reasons": [
+    "same title and author as \"The Way of a Pilgrim\" (the-way-of-a-pilgrim) under a variant author spelling; kept the richer record"
+   ]
+  },
+  {
+   "title": "Raja Yoga",
+   "authors": [
+    "Swami Sivananda"
+   ],
+   "isbn13": [
+    "9781425359829"
+   ],
+   "stage": "dedup",
+   "severity": "duplicate",
+   "reasons": [
+    "same title and author as \"Rāja-yoga.\" (raja-yoga) under a variant author spelling; kept the richer record"
+   ]
+  },
+  {
    "title": "Autobiography of a Yogi",
    "authors": [
     "Yogananda Paramahansa"
@@ -17165,20 +17252,6 @@
    "severity": "duplicate",
    "reasons": [
     "same title and author as \"Gods And Fighting Men\" (gods-and-fighting-men) under a variant author spelling; kept the richer record"
-   ]
-  },
-  {
-   "title": "The Way of a Pilgrim",
-   "authors": [
-    "R.M. French (Translator)"
-   ],
-   "isbn13": [
-    "9780281042074"
-   ],
-   "stage": "dedup",
-   "severity": "duplicate",
-   "reasons": [
-    "same title and author as \"The Way of a Pilgrim\" (the-way-of-a-pilgrim) under a variant author spelling; kept the richer record"
    ]
   },
   {
