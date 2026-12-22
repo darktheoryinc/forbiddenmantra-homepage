@@ -1,0 +1,357 @@
+# title | author | dept | tradition | level   (leading * = nominate for public-domain full-text check)
+## Buddhist, Zen, Vipassana, Tibetan
+The Miracle of Mindfulness | Thich Nhat Hanh | buddhism | buddhist | beginner
+Peace Is Every Step | Thich Nhat Hanh | buddhism | buddhist | beginner
+The Heart of the Buddha's Teaching | Thich Nhat Hanh | buddhism | buddhist | intermediate
+Being Peace | Thich Nhat Hanh | buddhism | buddhist | beginner
+Transformation and Healing | Thich Nhat Hanh | buddhism | buddhist | intermediate
+Touching Peace | Thich Nhat Hanh | buddhism | buddhist | beginner
+You Are Here | Thich Nhat Hanh | buddhism | buddhist | beginner
+How to Love | Thich Nhat Hanh | buddhism | buddhist | beginner
+Anger | Thich Nhat Hanh | mindfulness | buddhist | beginner
+Silence | Thich Nhat Hanh | buddhism | buddhist | beginner
+Savor | Thich Nhat Hanh | mindfulness | buddhist | beginner
+The Art of Living | Thich Nhat Hanh | buddhism | buddhist | beginner
+Mindfulness in Plain English | Henepola Gunaratana | buddhism | buddhist | beginner
+Beyond Mindfulness in Plain English | Henepola Gunaratana | buddhism | buddhist | intermediate
+Eight Mindful Steps to Happiness | Henepola Gunaratana | buddhism | buddhist | beginner
+Insight Meditation | Joseph Goldstein | buddhism | buddhist | beginner
+The Experience of Insight | Joseph Goldstein | buddhism | buddhist | intermediate
+Mindfulness: A Practical Guide to Awakening | Joseph Goldstein | buddhism | buddhist | intermediate
+One Dharma | Joseph Goldstein | buddhism | buddhist | intermediate
+Lovingkindness | Sharon Salzberg | buddhism | buddhist | beginner
+Real Happiness | Sharon Salzberg | mindfulness | secular | beginner
+A Path with Heart | Jack Kornfield | buddhism | buddhist | beginner
+Meditation for Beginners | Jack Kornfield | buddhism | buddhist | beginner
+The Wise Heart | Jack Kornfield | buddhism | buddhist | intermediate
+After the Ecstasy, the Laundry | Jack Kornfield | buddhism | buddhist | intermediate
+Bringing Home the Dharma | Jack Kornfield | buddhism | buddhist | beginner
+Buddha's Little Instruction Book | Jack Kornfield | buddhism | buddhist | beginner
+When Things Fall Apart | Pema Chodron | buddhism | buddhist | beginner
+The Places That Scare You | Pema Chodron | buddhism | buddhist | beginner
+Start Where You Are | Pema Chodron | buddhism | buddhist | beginner
+Comfortable with Uncertainty | Pema Chodron | buddhism | buddhist | beginner
+How to Meditate | Pema Chodron | buddhism | buddhist | beginner
+The Wisdom of No Escape | Pema Chodron | buddhism | buddhist | beginner
+Taking the Leap | Pema Chodron | buddhism | buddhist | beginner
+No Time to Lose | Pema Chodron | buddhism | buddhist | advanced
+Shambhala: The Sacred Path of the Warrior | Chogyam Trungpa | buddhism | buddhist | intermediate
+Cutting Through Spiritual Materialism | Chogyam Trungpa | buddhism | buddhist | intermediate
+Meditation in Action | Chogyam Trungpa | buddhism | buddhist | beginner
+The Myth of Freedom and the Way of Meditation | Chogyam Trungpa | buddhism | buddhist | intermediate
+Training the Mind and Cultivating Loving-Kindness | Chogyam Trungpa | buddhism | buddhist | intermediate
+True Perception | Chogyam Trungpa | buddhism | buddhist | intermediate
+The Art of Happiness | Dalai Lama | buddhism | buddhist | beginner
+Stages of Meditation | Dalai Lama | buddhism | buddhist | intermediate
+How to Practice | Dalai Lama | buddhism | buddhist | beginner
+The Joy of Living | Yongey Mingyur Rinpoche | buddhism | buddhist | beginner
+In Love with the World | Yongey Mingyur Rinpoche | buddhism | buddhist | intermediate
+Turning Confusion into Clarity | Yongey Mingyur Rinpoche | buddhism | buddhist | intermediate
+The Tibetan Book of Living and Dying | Sogyal Rinpoche | buddhism | buddhist | intermediate
+Liberation in the Palm of Your Hand | Pabongka Rinpoche | buddhism | buddhist | advanced
+The Jewel Ornament of Liberation | Gampopa | buddhism | buddhist | advanced
+The Way of the Bodhisattva | Shantideva | buddhism | buddhist | intermediate
+A Guide to the Bodhisattva Way of Life | Shantideva | buddhism | buddhist | intermediate
+The Great Treatise on the Stages of the Path to Enlightenment | Tsong-kha-pa | buddhism | buddhist | advanced
+The Attention Revolution | B. Alan Wallace | buddhism | buddhist | intermediate
+Minding Closely | B. Alan Wallace | buddhism | buddhist | advanced
+Stilling the Mind | B. Alan Wallace | buddhism | buddhist | advanced
+Genuine Happiness | B. Alan Wallace | buddhism | buddhist | intermediate
+Meditation Handbook | Geshe Kelsang Gyatso | buddhism | buddhist | beginner
+Transform Your Life | Geshe Kelsang Gyatso | buddhism | buddhist | beginner
+How to Understand the Mind | Geshe Kelsang Gyatso | buddhism | buddhist | intermediate
+Joyful Path of Good Fortune | Geshe Kelsang Gyatso | buddhism | buddhist | intermediate
+Introduction to Tantra | Lama Thubten Yeshe | buddhism | buddhist | intermediate
+Dzogchen: The Self-Perfected State | Chogyal Namkhai Norbu | buddhism | buddhist | advanced
+The Crystal and the Way of Light | Chogyal Namkhai Norbu | buddhism | buddhist | advanced
+Rainbow Painting | Tulku Urgyen Rinpoche | buddhism | buddhist | advanced
+As It Is | Tulku Urgyen Rinpoche | buddhism | buddhist | advanced
+Enlightened Courage | Dilgo Khyentse | buddhism | buddhist | intermediate
+Wild Awakening | Dzogchen Ponlop | buddhism | buddhist | intermediate
+Mahamudra: The Quintessence of Mind and Meditation | Takpo Tashi Namgyal | buddhism | buddhist | advanced
+The Six Yogas of Naropa | Glenn H. Mullin | buddhism | buddhist | advanced
+A Still Forest Pool | Ajahn Chah | buddhism | buddhist | beginner
+Food for the Heart | Ajahn Chah | buddhism | buddhist | intermediate
+Being Dharma | Ajahn Chah | buddhism | buddhist | intermediate
+Mindfulness, Bliss, and Beyond | Ajahn Brahm | buddhism | buddhist | intermediate
+Opening the Door of Your Heart | Ajahn Brahm | buddhism | buddhist | beginner
+The Art of Disappearing | Ajahn Brahm | buddhism | buddhist | beginner
+Practical Insight Meditation | Mahasi Sayadaw | buddhism | buddhist | intermediate
+The Progress of Insight | Mahasi Sayadaw | buddhism | buddhist | advanced
+The Heart of Buddhist Meditation | Nyanaponika Thera | buddhism | buddhist | intermediate
+Satipatthana: The Direct Path to Realization | Analayo | buddhism | buddhist | advanced
+The Path of Purification | Buddhaghosa | buddhism | buddhist | advanced
+In the Buddha's Words | Bhikkhu Bodhi | buddhism | buddhist | intermediate
+The Noble Eightfold Path | Bhikkhu Bodhi | buddhism | buddhist | beginner
+What the Buddha Taught | Walpola Rahula | buddhism | buddhist | beginner
+The Mind Illuminated | Culadasa | buddhism | buddhist | intermediate
+Mastering the Core Teachings of the Buddha | Daniel Ingram | buddhism | buddhist | advanced
+Seeing That Frees | Rob Burbea | buddhism | buddhist | advanced
+The Science of Enlightenment | Shinzen Young | buddhism | buddhist | intermediate
+Radical Acceptance | Tara Brach | mindfulness | buddhist | beginner
+True Refuge | Tara Brach | mindfulness | buddhist | beginner
+Radical Compassion | Tara Brach | mindfulness | buddhist | beginner
+Buddhism Without Beliefs | Stephen Batchelor | buddhism | buddhist | beginner
+Breath by Breath | Larry Rosenberg | buddhism | buddhist | intermediate
+In This Very Life | Sayadaw U Pandita | buddhism | buddhist | advanced
+The Issue at Hand | Gil Fronsdal | buddhism | buddhist | beginner
+Awakening the Buddha Within | Lama Surya Das | buddhism | buddhist | beginner
+Why Meditate? | Matthieu Ricard | mindfulness | buddhist | beginner
+Happiness | Matthieu Ricard | mindfulness | buddhist | beginner
+The Three Pillars of Zen | Philip Kapleau | buddhism | buddhist | intermediate
+Zen Mind, Beginner's Mind | Shunryu Suzuki | buddhism | buddhist | beginner
+Not Always So | Shunryu Suzuki | buddhism | buddhist | intermediate
+Branching Streams Flow in the Darkness | Shunryu Suzuki | buddhism | buddhist | advanced
+Everyday Zen | Charlotte Joko Beck | buddhism | buddhist | beginner
+Nothing Special | Charlotte Joko Beck | buddhism | buddhist | beginner
+Zen Training | Katsuki Sekida | buddhism | buddhist | intermediate
+Opening the Hand of Thought | Kosho Uchiyama | buddhism | buddhist | intermediate
+Zen Flesh, Zen Bones | Paul Reps | buddhism | buddhist | beginner
+Zen in the Art of Archery | Eugen Herrigel | buddhism | buddhist | beginner
+An Introduction to Zen Buddhism | D. T. Suzuki | buddhism | buddhist | beginner
+Essays in Zen Buddhism | D. T. Suzuki | buddhism | buddhist | intermediate
+The Zen Teaching of Huang Po | John Blofeld | buddhism | buddhist | intermediate
+The Platform Sutra of the Sixth Patriarch | Philip B. Yampolsky | buddhism | buddhist | intermediate
+The Zen Teaching of Bodhidharma | Red Pine | buddhism | buddhist | intermediate
+Moon in a Dewdrop | Dogen | buddhism | buddhist | advanced
+The Wind Bell | Taizan Maezumi | buddhism | buddhist | intermediate
+Hoofprint of the Ox | Sheng-yen | buddhism | buddhist | intermediate
+Wild Ivy: The Spiritual Autobiography of Zen Master Hakuin | Hakuin | buddhism | buddhist | advanced
+The Essential Zen Reader? | Kenneth Kraft | buddhism | buddhist | intermediate
+Zen Heart | Ezra Bayda | buddhism | buddhist | beginner
+Hardcore Zen | Brad Warner | buddhism | buddhist | beginner
+The Zen Way to the Martial Arts | Taisen Deshimaru | buddhism | buddhist | intermediate
+The Dhammapada | Eknath Easwaran | buddhism | buddhist | beginner
+The Dhammapada | Max Muller | buddhism | buddhist | beginner
+The Light of Asia | Edwin Arnold | buddhism | buddhist | beginner
+Buddhist Meditation | Edward Conze | buddhism | buddhist | intermediate
+The Buddha's Teachings on Meditation? | Walpola Rahula | buddhism | buddhist | intermediate
+## Mindfulness and modern secular teachers
+Wherever You Go, There You Are | Jon Kabat-Zinn | mindfulness | secular | beginner
+Full Catastrophe Living | Jon Kabat-Zinn | mindfulness | secular | beginner
+Mindfulness for Beginners | Jon Kabat-Zinn | mindfulness | secular | beginner
+Coming to Our Senses | Jon Kabat-Zinn | mindfulness | secular | intermediate
+Arriving at Your Own Door | Jon Kabat-Zinn | mindfulness | secular | beginner
+Meditation Is Not What You Think | Jon Kabat-Zinn | mindfulness | secular | beginner
+The Mindful Way Through Depression | Mark Williams | mindfulness | secular | beginner
+Mindfulness: Finding Peace in a Frantic World | Mark Williams | mindfulness | secular | beginner
+The Headspace Guide to Meditation and Mindfulness | Andy Puddicombe | mindfulness | secular | beginner
+10% Happier | Dan Harris | mindfulness | secular | beginner
+Meditation for Fidgety Skeptics | Dan Harris | mindfulness | secular | beginner
+Waking Up | Sam Harris | consciousness | secular | intermediate
+Altered Traits | Daniel Goleman | mindfulness | secular | intermediate
+The Meditative Mind | Daniel Goleman | mindfulness | secular | intermediate
+Why Buddhism Is True | Robert Wright | mindfulness | secular | intermediate
+The Relaxation Response | Herbert Benson | mind-body | secular | beginner
+Search Inside Yourself | Chade-Meng Tan | mindfulness | secular | beginner
+Buddha's Brain | Rick Hanson | mindfulness | secular | beginner
+Meditations to Change Your Brain | Rick Hanson | mindfulness | secular | beginner
+The Craving Mind | Judson Brewer | mindfulness | secular | intermediate
+Unwinding Anxiety | Judson Brewer | mindfulness | secular | beginner
+Mindsight | Daniel J. Siegel | mindfulness | secular | intermediate
+The Mindful Geek | Michael W. Taft | mindfulness | secular | beginner
+Meditation for Dummies | Stephan Bodian | mindfulness | secular | beginner
+Real Happiness at Work | Sharon Salzberg | mindfulness | secular | beginner
+The Wisdom of Insecurity | Alan Watts | consciousness | nondual | beginner
+The Way of Zen | Alan Watts | buddhism | buddhist | beginner
+Stress Reduction Handbook? | Jon Kabat-Zinn | mindfulness | secular | beginner
+The Four Agreements? | Don Miguel Ruiz | personal-growth | secular | beginner
+## Hindu, yogic and Tantric
+*Raja Yoga | Swami Vivekananda | yoga | hindu | intermediate
+*The Yoga Sutras of Patanjali | Patanjali | yoga | hindu | intermediate
+The Yoga Sutras of Patanjali | Swami Satchidananda | yoga | hindu | intermediate
+The Yoga-Sutra of Patanjali | Edwin F. Bryant | yoga | hindu | advanced
+Light on the Yoga Sutras of Patanjali | B. K. S. Iyengar | yoga | hindu | advanced
+Light on Yoga | B. K. S. Iyengar | yoga | hindu | intermediate
+Light on Pranayama | B. K. S. Iyengar | yoga | hindu | intermediate
+The Yoga Tradition | Georg Feuerstein | yoga | hindu | advanced
+The Deeper Dimension of Yoga | Georg Feuerstein | yoga | hindu | intermediate
+Tantra: The Path of Ecstasy | Georg Feuerstein | tantra | tantric | intermediate
+Meditation and Its Practice | Swami Rama | yoga | hindu | intermediate
+Path of Fire and Light | Swami Rama | yoga | hindu | intermediate
+Living with the Himalayan Masters | Swami Rama | yoga | hindu | intermediate
+Meditations from the Tantras | Swami Satyananda Saraswati | tantra | tantric | intermediate
+Dharana Darshan | Swami Satyananda Saraswati | yoga | hindu | intermediate
+Asana Pranayama Mudra Bandha | Swami Satyananda Saraswati | yoga | hindu | intermediate
+Kundalini Tantra | Swami Satyananda Saraswati | tantra | tantric | advanced
+Four Chapters on Freedom | Swami Satyananda Saraswati | yoga | hindu | advanced
+Hatha Yoga Pradipika | Swami Muktibodhananda | yoga | hindu | intermediate
+*The Gheranda Samhita | Srisa Chandra Vasu | yoga | hindu | intermediate
+*The Shiva Samhita | Srisa Chandra Vasu | yoga | hindu | intermediate
+Concentration and Meditation | Swami Sivananda | yoga | hindu | intermediate
+Japa Yoga | Swami Sivananda | sanskrit-mantras | hindu | intermediate
+Meditate | Swami Muktananda | yoga | hindu | beginner
+Play of Consciousness | Swami Muktananda | tantra | tantric | advanced
+Kundalini: The Secret of Life | Swami Muktananda | subtle-body | tantric | intermediate
+Autobiography of a Yogi | Paramahansa Yogananda | yoga | hindu | beginner
+Scientific Healing Affirmations | Paramahansa Yogananda | yoga | hindu | beginner
+The Second Coming of Christ | Paramahansa Yogananda | christian-mysticism | hindu | intermediate
+God Talks with Arjuna | Paramahansa Yogananda | hinduism | hindu | advanced
+How to Know God | Swami Prabhavananda | yoga | hindu | intermediate
+Be Here Now | Ram Dass | consciousness | hindu | beginner
+Journey of Awakening | Ram Dass | consciousness | hindu | beginner
+Be As You Are | Ramana Maharshi | consciousness | nondual | intermediate
+Talks with Sri Ramana Maharshi | Ramana Maharshi | consciousness | nondual | intermediate
+I Am That | Nisargadatta Maharaj | consciousness | nondual | intermediate
+Passage Meditation | Eknath Easwaran | yoga | hindu | beginner
+Meditation: A Simple Eight-Point Program | Eknath Easwaran | mindfulness | hindu | beginner
+Inner Engineering | Sadhguru | yoga | hindu | beginner
+Meditation: The First and Last Freedom | Osho | consciousness | hindu | beginner
+The Book of Secrets | Osho | tantra | tantric | intermediate
+The Radiance Sutras | Lorin Roche | tantra | tantric | intermediate
+Meditation for the Love of It | Sally Kempton | yoga | tantric | beginner
+Awakening Shakti | Sally Kempton | tantra | tantric | intermediate
+Kashmir Shaivism: The Secret Supreme | Swami Lakshmanjoo | tantra | tantric | advanced
+The Doctrine of Vibration | Mark S. G. Dyczkowski | tantra | tantric | advanced
+Vijnanabhairava | Jaideva Singh | tantra | tantric | advanced
+Wheels of Life | Anodea Judith | subtle-body | tantric | beginner
+Eastern Body, Western Mind | Anodea Judith | subtle-body | tantric | intermediate
+The Untethered Soul | Michael A. Singer | consciousness | nondual | beginner
+The Power of Now | Eckhart Tolle | consciousness | nondual | beginner
+A New Earth | Eckhart Tolle | consciousness | nondual | beginner
+Stillness Speaks | Eckhart Tolle | consciousness | nondual | beginner
+The Science of Being and Art of Living | Maharishi Mahesh Yogi | consciousness | hindu | beginner
+Transcendence | Norman E. Rosenthal | mind-body | secular | beginner
+Strength in Stillness | Bob Roth | mindfulness | secular | beginner
+Science of Meditation | Swami Kripalvananda | yoga | hindu | intermediate
+Raja Yoga | Swami Vivekananda | yoga | hindu | intermediate
+Karma Yoga and Bhakti Yoga | Swami Vivekananda | yoga | hindu | intermediate
+The Yoga Vasistha | Swami Venkatesananda | hinduism | hindu | advanced
+The Bhagavad Gita | Eknath Easwaran | hinduism | hindu | beginner
+The Bhagavad Gita | Winthrop Sargeant | hinduism | hindu | intermediate
+The Upanishads | Eknath Easwaran | hinduism | hindu | intermediate
+The Upanishads | Juan Mascaro | hinduism | hindu | intermediate
+## Taoist meditation and internal cultivation
+Taoist Meditation | Thomas Cleary | taoism | taoist | intermediate
+The Secret of the Golden Flower | Thomas Cleary | taoism | taoist | advanced
+Understanding Reality | Thomas Cleary | taoism | taoist | advanced
+Vitality, Energy, Spirit | Thomas Cleary | taoism | taoist | advanced
+Taoist Meditation and Longevity Techniques | Livia Kohn | taoism | taoist | advanced
+Sitting in Oblivion | Livia Kohn | taoism | taoist | advanced
+Taoist Meditation: The Mao-shan Tradition of Great Purity | Isabelle Robinet | taoism | taoist | advanced
+Cultivating Stillness | Eva Wong | taoism | taoist | intermediate
+Harmonizing Yin and Yang | Eva Wong | taoism | taoist | intermediate
+Seven Taoist Masters | Eva Wong | taoism | taoist | beginner
+The Shambhala Guide to Taoism | Eva Wong | taoism | taoist | beginner
+Awaken Healing Energy Through the Tao | Mantak Chia | neigong | taoist | intermediate
+Taoist Cosmic Healing | Mantak Chia | neigong | taoist | intermediate
+Fusion of the Five Elements | Mantak Chia | neigong | taoist | advanced
+Taoist Secrets of Love | Mantak Chia | taoism | taoist | intermediate
+The Inner Smile | Mantak Chia | qigong | taoist | beginner
+Bone Marrow Nei Kung | Mantak Chia | neigong | taoist | intermediate
+Iron Shirt Chi Kung | Mantak Chia | qigong | taoist | intermediate
+Chi Self-Massage | Mantak Chia | qigong | taoist | beginner
+Taoist Ways to Transform Stress into Vitality | Mantak Chia | qigong | taoist | intermediate
+Nei Gong | Damo Mitchell | neigong | taoist | advanced
+The Way of Qigong | Kenneth S. Cohen | qigong | taoist | beginner
+The Tao of Health, Sex, and Longevity | Daniel Reid | taoism | taoist | beginner
+365 Tao: Daily Meditations | Deng Ming-Dao | taoism | taoist | beginner
+Everyday Tao | Deng Ming-Dao | taoism | taoist | beginner
+Scholar Warrior | Deng Ming-Dao | taoism | taoist | intermediate
+Taoist Yoga: Alchemy and Immortality | Lu K'uan Yu | taoism | taoist | advanced
+Secrets of Chinese Meditation | Lu K'uan Yu | taoism | taoist | advanced
+The Complete Works of Lao Tzu | Hua-Ching Ni | taoism | taoist | intermediate
+Awakening to Reality | Zhang Boduan | taoism | taoist | advanced
+Tao Te Ching | Stephen Mitchell | taoism | taoist | beginner
+Tao Te Ching | Gia-fu Feng | taoism | taoist | beginner
+Tao Te Ching | Ursula K. Le Guin | taoism | taoist | beginner
+The Way of Chuang Tzu | Thomas Merton | taoism | taoist | beginner
+Chuang Tzu: Basic Writings | Burton Watson | taoism | taoist | intermediate
+The Book of Chuang Tzu | Martin Palmer | taoism | taoist | intermediate
+*Tao Te King | Laozi | taoism | taoist | beginner
+*The Writings of Chuang Tzu | Zhuangzi | taoism | taoist | intermediate
+Daoism in China? | Livia Kohn | taoism | taoist | intermediate
+The Tao of Pooh? | Benjamin Hoff | taoism | taoist | beginner
+The Healing Tao | Mantak Chia | taoism | taoist | beginner
+Opening the Dragon Gate | Chen Kaidi | taoism | taoist | intermediate
+Chi Kung: Way of Power | Lam Kam Chuen | qigong | taoist | beginner
+The Way of Energy | Lam Kam Chuen | qigong | taoist | beginner
+Qigong Empowerment | Master Zhongxian Wu | qigong | taoist | intermediate
+Standing Qigong for Health and Martial Arts | Zhang Xue Xin? | qigong | taoist | intermediate
+## Christian mysticism and contemplative prayer
+*The Cloud of Unknowing | Anonymous | christian-mysticism | christian | intermediate
+The Cloud of Unknowing | Carmen Acevedo Butler | christian-mysticism | christian | intermediate
+*The Imitation of Christ | Thomas a Kempis | christian-mysticism | christian | beginner
+*The Practice of the Presence of God | Brother Lawrence | christian-mysticism | christian | beginner
+*Interior Castle | Teresa of Avila | christian-mysticism | christian | intermediate
+*The Interior Castle | Saint Teresa of Avila | christian-mysticism | christian | intermediate
+The Life of Teresa of Jesus | Teresa of Avila | christian-mysticism | christian | intermediate
+The Way of Perfection | Teresa of Avila | christian-mysticism | christian | intermediate
+*Dark Night of the Soul | John of the Cross | christian-mysticism | christian | intermediate
+The Ascent of Mount Carmel | John of the Cross | christian-mysticism | christian | advanced
+The Living Flame of Love | John of the Cross | christian-mysticism | christian | advanced
+*Revelations of Divine Love | Julian of Norwich | christian-mysticism | christian | beginner
+*Showings | Julian of Norwich | christian-mysticism | christian | beginner
+*The Spiritual Exercises | Ignatius of Loyola | christian-mysticism | christian | intermediate
+*Introduction to the Devout Life | Francis de Sales | christian-mysticism | christian | beginner
+*Theologia Germanica | Susanna Winkworth | christian-mysticism | christian | intermediate
+*The Fire of Love | Richard Rolle | christian-mysticism | christian | intermediate
+*The Scale of Perfection | Walter Hilton | christian-mysticism | christian | intermediate
+*The Mystical Theology | Dionysius the Areopagite | christian-mysticism | christian | advanced
+*The Journey of the Mind to God | Bonaventure | christian-mysticism | christian | advanced
+*Mysticism | Evelyn Underhill | christian-mysticism | christian | intermediate
+*Practical Mysticism | Evelyn Underhill | christian-mysticism | christian | beginner
+*The Confessions | Augustine of Hippo | christian-mysticism | christian | intermediate
+*The Way of a Pilgrim | Anonymous | christian-mysticism | christian | beginner
+*The Little Flowers of Saint Francis | Anonymous | christian-mysticism | christian | beginner
+The Philokalia | Nikodimos of the Holy Mountain | christian-mysticism | christian | advanced
+The Ladder of Divine Ascent | John Climacus | christian-mysticism | christian | advanced
+The Praktikos | Evagrius Ponticus | christian-mysticism | christian | advanced
+The Mystical Theology of the Eastern Church | Vladimir Lossky | christian-mysticism | christian | advanced
+New Seeds of Contemplation | Thomas Merton | christian-mysticism | christian | intermediate
+Contemplative Prayer | Thomas Merton | christian-mysticism | christian | intermediate
+The Seven Storey Mountain | Thomas Merton | christian-mysticism | christian | beginner
+Thoughts in Solitude | Thomas Merton | christian-mysticism | christian | beginner
+Open Mind, Open Heart | Thomas Keating | christian-mysticism | christian | beginner
+Intimacy with God | Thomas Keating | christian-mysticism | christian | intermediate
+Centering Prayer and Inner Awakening | Cynthia Bourgeault | christian-mysticism | christian | intermediate
+The Wisdom Way of Knowing | Cynthia Bourgeault | christian-mysticism | christian | intermediate
+Word into Silence | John Main | christian-mysticism | christian | beginner
+Moment of Christ | John Main | christian-mysticism | christian | beginner
+Jesus: The Teacher Within | Laurence Freeman | christian-mysticism | christian | intermediate
+The Way of the Heart | Henri J. M. Nouwen | christian-mysticism | christian | beginner
+Sadhana: A Way to God | Anthony de Mello | christian-mysticism | christian | beginner
+Awareness | Anthony de Mello | christian-mysticism | christian | beginner
+The Way of Pilgrimage? | Richard Rohr | christian-mysticism | christian | beginner
+The Naked Now | Richard Rohr | christian-mysticism | christian | intermediate
+Falling Upward | Richard Rohr | christian-mysticism | christian | beginner
+Celtic Daily Prayer? | Northumbria Community | christian-mysticism | christian | beginner
+Meister Eckhart: Selected Writings | Meister Eckhart | christian-mysticism | christian | advanced
+The Complete Mystical Works of Meister Eckhart | Meister Eckhart | christian-mysticism | christian | advanced
+The Soul's Journey into God | Bonaventure | christian-mysticism | christian | advanced
+Philosophy as a Way of Life | Pierre Hadot | philosophy | secular | advanced
+The Inner Citadel | Pierre Hadot | philosophy | secular | advanced
+Mysticism: Christian and Buddhist | D. T. Suzuki | comparative-religion | comparative | intermediate
+## Sufi contemplation
+The Essential Rumi | Jalal al-Din Rumi | islam-sufism | islamic | beginner
+The Masnavi | Jalal al-Din Rumi | islam-sufism | islamic | advanced
+The Soul of Rumi | Coleman Barks | islam-sufism | islamic | beginner
+The Alchemy of Happiness | Al-Ghazali | islam-sufism | islamic | intermediate
+The Niche of Lights | Al-Ghazali | islam-sufism | islamic | advanced
+The Sufi Path of Love | William C. Chittick | islam-sufism | islamic | advanced
+Mystical Dimensions of Islam | Annemarie Schimmel | islam-sufism | islamic | advanced
+What Is Sufism? | Martin Lings | islam-sufism | islamic | intermediate
+Sufism: The Transformation of the Heart | Llewellyn Vaughan-Lee | islam-sufism | islamic | intermediate
+Prayer of the Heart in Christian and Sufi Mysticism | Llewellyn Vaughan-Lee | islam-sufism | islamic | intermediate
+Sufi Meditation and Contemplation | Sufi Meditation? | islam-sufism | islamic | intermediate
+The Sufis | Idries Shah | islam-sufism | islamic | intermediate
+The Way of the Sufi | Idries Shah | islam-sufism | islamic | beginner
+Living Presence | Kabir Helminski | islam-sufism | islamic | beginner
+The Mysticism of Sound and Music | Hazrat Inayat Khan | islam-sufism | islamic | intermediate
+Doorkeeper of the Heart | Rabia | islam-sufism | islamic | beginner
+The Conference of the Birds | Farid ud-Din Attar | islam-sufism | islamic | intermediate
+The Gift | Hafiz | islam-sufism | islamic | beginner
+The Seven Valleys and the Four Valleys? | Baha'u'llah | islam-sufism | islamic | intermediate
+Ibn Arabi: The Bezels of Wisdom | Ibn al-Arabi | islam-sufism | islamic | advanced
+The Book of Wisdom? | Ibn Ata Allah | islam-sufism | islamic | intermediate
+The Sufi Book of Spiritual Ascent | Abd al-Rahman al-Sulami | islam-sufism | islamic | advanced
+Sufi Wisdom | Idries Shah | islam-sufism | islamic | beginner
+## Jewish and comparative contemplative
+Jewish Meditation | Aryeh Kaplan | judaism-kabbalah | jewish | beginner
+Meditation and Kabbalah | Aryeh Kaplan | judaism-kabbalah | jewish | advanced
+Meditation and the Bible | Aryeh Kaplan | judaism-kabbalah | jewish | intermediate
+Sefer Yetzirah | Aryeh Kaplan | judaism-kabbalah | jewish | advanced
+The Varieties of Religious Experience | William James | comparative-religion | comparative | intermediate
+Cosmic Consciousness | Richard Maurice Bucke | consciousness | comparative | intermediate
+The Perennial Philosophy | Aldous Huxley | comparative-religion | comparative | intermediate
+The Doors of Perception? | Aldous Huxley | consciousness | comparative | intermediate
