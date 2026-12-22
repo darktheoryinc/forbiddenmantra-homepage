@@ -44,18 +44,22 @@
   minBtn.setAttribute('aria-label', 'Minimize the digital librarian');
   var head = h('div', { 'class': 'lib-head' }, [h('span', { 'class': 'lib-title', lang: 'en' }, ['Digital librarian']), minBtn]);
   var body = h('div', { 'class': 'lib-body', id: 'lib-body' }, [avatar, display]);
-  var panel = h('section', { 'class': 'lib-panel', role: 'complementary', 'aria-label': 'Digital librarian', lang: 'en' }, [head, body]);
+  /* Ask box: the panel used to be display-only (it only reacted to the page's own search boxes), so visitors could not type to her. */
+  var askInput = h('input', { type: 'search', name: 'q', id: 'lib-q', 'class': 'lib-q', placeholder: 'Title, author, subject or ISBN', autocomplete: 'off', enterkeyhint: 'search', 'aria-label': 'Ask the digital librarian: title, author, subject or ISBN' });
+  var askBtn = h('button', { type: 'submit', 'class': 'lib-send' }, ['Ask']);
+  var askForm = h('form', { 'class': 'lib-ask', role: 'search', action: root + 'search/index.html', method: 'get' }, [askInput, askBtn]); /* without JavaScript it falls back to the ordinary search page */
+  var panel = h('section', { 'class': 'lib-panel', role: 'complementary', 'aria-label': 'Digital librarian', lang: 'en' }, [head, body, askForm]);
   var chip = h('button', { type: 'button', 'class': 'lib-chip', 'aria-label': 'Open the digital librarian', 'aria-expanded': 'false', 'aria-controls': 'lib-body' }, [h('span', { 'class': 'lib-chip-i' }), h('span', { 'class': 'lib-chip-t' }, ['Librarian'])]);
   if (art) { var pt = chip.firstChild; pt.className = 'lib-chip-i lib-chip-face'; pt.style.backgroundImage = 'url(' + art.src + ')'; }
   else chip.firstChild.innerHTML = lotus.replace(/lg1/g, 'lc1').replace(/lg2/g, 'lc2');
   host.appendChild(panel); host.appendChild(chip); host.hidden = false;
-  host.className = 'lib';
+  host.className = 'lib'; doc.documentElement.classList.add('has-lib'); /* lets the footer leave room so the fixed librarian and the host badge never sit on its last links */
 
   // ---------- visibility: open / minimized / off (remembered per browser) ----------
   /* Original behaviour: open on larger screens (greeting + panel), a small button on narrow screens. If she opened by herself she tucks away when the visitor scrolls on, so she never sits over page content. Only the visitor's own Minimize/open/hide choices are remembered. */
   var saved = store.get(), mode = saved || (window.innerWidth < (cfg.startMinimizedBelowPx || 700) ? 'min' : 'open'), auto = false, autoY = 0, autoTimer = null;
   function setMode(m, focus, isAuto) {
-    mode = m; auto = isAuto === true && m === 'open'; if (!isAuto) store.set(m); /* isAuto === 'init' restores the saved state without re-saving it */ if (auto) autoY = window.pageYOffset;
+    mode = m; auto = isAuto === true && m === 'open'; host.toggleAttribute('data-compact', auto); /* compact (shorter) while she opened herself beside the page's search; full size once the visitor uses her */ if (!isAuto) store.set(m); /* isAuto === 'init' restores the saved state without re-saving it */ if (auto) autoY = window.pageYOffset;
     host.setAttribute('data-mode', m);
     panel.hidden = m !== 'open'; chip.hidden = m !== 'min';
     minBtn.setAttribute('aria-expanded', String(m === 'open')); chip.setAttribute('aria-expanded', String(m === 'open'));
@@ -185,8 +189,12 @@
     if (auto && !pending && !list.children.length) { clearTimeout(autoTimer); autoTimer = setTimeout(function () { if (auto && !list.children.length) setMode('min', false, true); }, 1500); }
   });
 
+  // typing to her: Enter or the Ask button searches the same catalogue index (the panel's own box is excluded from the page-wide input listener above)
+  askForm.addEventListener('submit', function (e) { e.preventDefault(); submitQuery(askInput.value, { source: 'panel' }); setState(askInput.value.trim() ? 'think' : 'idle'); });
+  askInput.addEventListener('focus', function () { auto = false; host.removeAttribute('data-compact'); setState('listen'); ensure(); });
+  askInput.addEventListener('blur', function () { if (state === 'listen') setState('idle'); });
   // a search page opened with ?q= : search at once
-  var urlQ = (new URLSearchParams(location.search)).get('q');
+  var urlQ = (new URLSearchParams(location.search)).get('q'); if (urlQ) askInput.value = urlQ;
   if (urlQ && mode !== 'off') submitQuery(urlQ, { source: 'url' });
   else { say('Hello. Ask me for a title, author, subject or ISBN.'); if (mode === 'open') { setState('greet'); } }
   setMode(mode, false, 'init');
