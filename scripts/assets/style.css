@@ -560,16 +560,11 @@ p[data-grid-note]{margin:10px 0 0;font-size:12.5px;color:var(--muted)}
 .f-q-row{display:flex;align-items:center;gap:10px}.f-q-row .voice-wrap{flex:1 1 auto;min-width:0}.f-q-row>input{flex:1 1 auto;min-width:0;width:auto}
 @media(max-width:620px){.fm-face{width:34px;height:34px}.nav-search .fm-face{width:36px;height:36px;margin-inline-end:8px}}
 
-/* Librarian fixes: typed questions + clear of the host's own "Powered by Netlify" badge.
+/* Librarian fix: clear of the host's own "Powered by Netlify" badge.
    The badge is injected by Netlify at the bottom-right (about 44px tall, 12-16px from the edge), which is where the librarian sat, so --lib-bottom lifts her above it with a gap.
-   It is also a safe margin where no badge exists. The ask box lives inside the panel; the panel scrolls on short screens so nothing is ever cut off. */
-.lib-ask{display:flex;gap:8px;padding:0 12px 12px;margin:0}
-.lib-q{flex:1;min-width:0;height:40px;padding:0 12px;border-radius:10px;border:1px solid rgba(216,180,107,.7);background:#FBF6EA;color:#183F3B;font:500 14px 'Space Grotesk','Inter','Segoe UI',system-ui,sans-serif;box-shadow:none}
-.lib-q::placeholder{color:#5f6f6b;opacity:1}
-.lib-send{flex:0 0 auto;height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--lg);background:linear-gradient(180deg,#E7C97F,#CFA24E);color:#183F3B;font:700 12px 'Space Grotesk','Inter','Segoe UI',system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
-.lib-send:hover{filter:brightness(1.06)}
-.lib .lib-q:focus-visible{outline:3px solid #fff3c4;outline-offset:1px}
+   It is also a safe margin where no badge exists. The panel scrolls on short screens so nothing is ever cut off. */
 .lib-panel{max-height:calc(100vh - var(--lib-bottom) - 12px);max-height:calc(100dvh - var(--lib-bottom) - 12px);overflow-y:auto}
-html.has-lib .site-footer{padding-bottom:150px}
-@media(min-width:701px){.lib-display{max-height:min(200px,38vh);overflow-y:auto}} /* with the ask box added, keep the panel no taller than before: long result lists scroll inside her display instead of growing the panel over the page's own search controls */
+@media(min-width:701px){.lib-display{max-height:min(200px,38vh);overflow-y:auto}} /* the lifted panel must not grow over the page's own search controls (the microphone): long result lists scroll inside her display */
 @media(max-width:700px){.lib[data-compact] .lib-display{max-height:108px;min-height:0;overflow-y:auto}.lib[data-compact] .lib-avatar{flex-basis:72px;width:72px}} /* phones: while she has opened herself beside the page's own search, stay short enough not to cover its microphone and filters */
+.fm-face[role=button]{cursor:pointer}.fm-face[role=button]:focus-visible{outline:3px solid #D8B46B;outline-offset:2px}
+.fm-face-cap{display:inline-block;margin-inline-start:10px;font-size:.92em;font-weight:600;letter-spacing:0;text-transform:none;color:inherit;opacity:.85}
