@@ -191,6 +191,9 @@
   .fm-ad span{font-size:.94rem;color:#e6efff;display:block}
   .fm-ad b{background:#fff;color:#1454d2;border-radius:999px;padding:11px 20px;white-space:nowrap}
   @media (max-width:600px){.fm-search .fm-row{flex-direction:column}.fm-ad{flex-direction:column;text-align:center}}
+  /* Cream theme only: the original dark brown/black theme (the ◐ toggle) is switched off, so the page always keeps the light cream background. */
+  html[data-theme="dark"]{--color-bg:#f8f2e6;--color-surface:#fffaf2;--color-surface-2:#f4ead8;--color-border:rgba(180,145,85,.22);--color-text:#231f1a;--color-text-muted:#766b5c;--color-primary:#c6963f;--color-primary-dark:#9c6e29;--color-primary-soft:#f2dfbd;--shadow-sm:0 4px 18px rgba(155,122,70,.10);--shadow-md:0 18px 42px rgba(155,122,70,.18);}
+  [data-theme-toggle]{display:none}
   </style>
 </head>
 <body>
