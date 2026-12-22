@@ -1,4 +1,5 @@
 {
+  "build": { "maxStaticBookPages": 6250 },
   "name": "Forbidden Mantra Press",
   "tagline": "A curated library of sacred texts, practice and inner cultivation",
   "catalogueAsOf": "2026-10-27",
